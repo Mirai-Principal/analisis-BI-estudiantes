@@ -1,0 +1,267 @@
+﻿pais,provincia,canton,sexo,Count of id_estudiante
+Austria,Viena,Desconocida,Femenino,1
+China,Beijing,Desconocida,Masculino,1
+Colombia,Bogotá D.C.,Bogotá D.C.,Femenino,2
+Colombia,Bogotá D.C.,Bogotá D.C.,Masculino,2
+Desconocida,Desconocida,Desconocida,Desconocido,1
+Ecuador,Azuay,Cuenca,Femenino,20
+Ecuador,Azuay,Cuenca,Masculino,27
+Ecuador,Azuay,Gualaceo,Femenino,2
+Ecuador,Azuay,Gualaceo,Masculino,2
+Ecuador,Azuay,Paute,Femenino,3
+Ecuador,Azuay,Paute,Masculino,2
+Ecuador,Azuay,Sigsig,Masculino,2
+Ecuador,Bolivar,Caluma,Femenino,36
+Ecuador,Bolivar,Caluma,Masculino,29
+Ecuador,Bolivar,Chillanes,Femenino,39
+Ecuador,Bolivar,Chillanes,Masculino,41
+Ecuador,Bolivar,Chimbo,Femenino,45
+Ecuador,Bolivar,Chimbo,Masculino,59
+Ecuador,Bolivar,Echeandia,Femenino,17
+Ecuador,Bolivar,Echeandia,Masculino,16
+Ecuador,Bolivar,Guaranda,Femenino,421
+Ecuador,Bolivar,Guaranda,Masculino,627
+Ecuador,Bolivar,San Miguel,Femenino,145
+Ecuador,Bolivar,San Miguel,Masculino,168
+Ecuador,Cañar,Azogues,Femenino,12
+Ecuador,Cañar,Azogues,Masculino,20
+Ecuador,Cañar,Biblian,Femenino,1
+Ecuador,Cañar,Biblian,Masculino,8
+Ecuador,Cañar,Cañar,Femenino,126
+Ecuador,Cañar,Cañar,Masculino,221
+Ecuador,Cañar,El Tambo,Femenino,21
+Ecuador,Cañar,El Tambo,Masculino,25
+Ecuador,Cañar,La Troncal,Femenino,11
+Ecuador,Cañar,La Troncal,Masculino,6
+Ecuador,Cañar,Suscal,Femenino,9
+Ecuador,Cañar,Suscal,Masculino,23
+Ecuador,Carchi,Bolivar,Femenino,18
+Ecuador,Carchi,Bolivar,Masculino,11
+Ecuador,Carchi,Espejo,Femenino,9
+Ecuador,Carchi,Espejo,Masculino,12
+Ecuador,Carchi,Mira,Femenino,1
+Ecuador,Carchi,Montufar,Femenino,4
+Ecuador,Carchi,Montufar,Masculino,10
+Ecuador,Carchi,Montúfar,Femenino,4
+Ecuador,Carchi,Montúfar,Masculino,21
+Ecuador,Carchi,Tulcan,Femenino,17
+Ecuador,Carchi,Tulcan,Masculino,41
+Ecuador,Chimborazo,Alausi,Femenino,182
+Ecuador,Chimborazo,Alausi,Masculino,211
+Ecuador,Chimborazo,Alausí,Femenino,50
+Ecuador,Chimborazo,Alausí,Masculino,58
+Ecuador,Chimborazo,Chambo,Femenino,86
+Ecuador,Chimborazo,Chambo,Masculino,145
+Ecuador,Chimborazo,Chunchi,Femenino,43
+Ecuador,Chimborazo,Chunchi,Masculino,50
+Ecuador,Chimborazo,Colta,Femenino,72
+Ecuador,Chimborazo,Colta,Masculino,167
+Ecuador,Chimborazo,Cumanda,Femenino,50
+Ecuador,Chimborazo,Cumanda,Masculino,40
+Ecuador,Chimborazo,Guamote,Femenino,130
+Ecuador,Chimborazo,Guamote,Masculino,190
+Ecuador,Chimborazo,Guano,Femenino,244
+Ecuador,Chimborazo,Guano,Masculino,288
+Ecuador,Chimborazo,Pallatanga,Femenino,60
+Ecuador,Chimborazo,Pallatanga,Masculino,94
+Ecuador,Chimborazo,Penipe,Femenino,37
+Ecuador,Chimborazo,Penipe,Masculino,23
+Ecuador,Chimborazo,Riobamba,Femenino,7849
+Ecuador,Chimborazo,Riobamba,Masculino,11143
+Ecuador,Cotopaxi,La Mana,Femenino,14
+Ecuador,Cotopaxi,La Mana,Masculino,32
+Ecuador,Cotopaxi,Latacunga,Femenino,176
+Ecuador,Cotopaxi,Latacunga,Masculino,313
+Ecuador,Cotopaxi,Pangua,Femenino,1
+Ecuador,Cotopaxi,Pangua,Masculino,2
+Ecuador,Cotopaxi,Pujili,Femenino,11
+Ecuador,Cotopaxi,Pujili,Masculino,24
+Ecuador,Cotopaxi,Salcedo,Femenino,77
+Ecuador,Cotopaxi,Salcedo,Masculino,180
+Ecuador,Cotopaxi,Saquisili,Femenino,17
+Ecuador,Cotopaxi,Saquisili,Masculino,28
+Ecuador,Cotopaxi,Sigchos,Femenino,7
+Ecuador,Cotopaxi,Sigchos,Masculino,14
+Ecuador,El Oro,Arenillas,Femenino,9
+Ecuador,El Oro,Arenillas,Masculino,4
+Ecuador,El Oro,Atahualpa,Femenino,1
+Ecuador,El Oro,Atahualpa,Masculino,5
+Ecuador,El Oro,Balsas,Masculino,1
+Ecuador,El Oro,El Guabo,Masculino,1
+Ecuador,El Oro,Huaquillas,Femenino,8
+Ecuador,El Oro,Huaquillas,Masculino,32
+Ecuador,El Oro,Machala,Femenino,46
+Ecuador,El Oro,Machala,Masculino,146
+Ecuador,El Oro,Marcabeli,Femenino,2
+Ecuador,El Oro,Marcabeli,Masculino,3
+Ecuador,El Oro,Pasaje,Femenino,7
+Ecuador,El Oro,Pasaje,Masculino,28
+Ecuador,El Oro,Piñas,Femenino,31
+Ecuador,El Oro,Piñas,Masculino,76
+Ecuador,El Oro,Santa Rosa,Femenino,7
+Ecuador,El Oro,Santa Rosa,Masculino,17
+Ecuador,El Oro,Zaruma,Femenino,1
+Ecuador,El Oro,Zaruma,Masculino,9
+Ecuador,Esmeraldas,Atacames,Femenino,3
+Ecuador,Esmeraldas,Atacames,Masculino,10
+Ecuador,Esmeraldas,Eloy Alfaro,Femenino,3
+Ecuador,Esmeraldas,Esmeraldas,Femenino,355
+Ecuador,Esmeraldas,Esmeraldas,Masculino,675
+Ecuador,Esmeraldas,Muisne,Femenino,9
+Ecuador,Esmeraldas,Muisne,Masculino,8
+Ecuador,Esmeraldas,Quininde,Femenino,82
+Ecuador,Esmeraldas,Quininde,Masculino,100
+Ecuador,Esmeraldas,Rioverde,Femenino,7
+Ecuador,Esmeraldas,Rioverde,Masculino,1
+Ecuador,Esmeraldas,San Lorenzo,Femenino,2
+Ecuador,Esmeraldas,San Lorenzo,Masculino,5
+Ecuador,Galapagos,Isabela,Masculino,5
+Ecuador,Galapagos,San Cristóbal,Femenino,13
+Ecuador,Galapagos,San Cristóbal,Masculino,2
+Ecuador,Galapagos,Santa Cruz,Femenino,6
+Ecuador,Galapagos,Santa Cruz,Masculino,13
+Ecuador,Guayas,Duran,Masculino,1
+Ecuador,Guayas,El Empalme,Femenino,2
+Ecuador,Guayas,El Empalme,Masculino,2
+Ecuador,Guayas,Guayaquil,Femenino,179
+Ecuador,Guayas,Guayaquil,Masculino,180
+Ecuador,Guayas,Milagro,Femenino,23
+Ecuador,Guayas,Milagro,Masculino,24
+Ecuador,Guayas,Naranjal,Masculino,7
+Ecuador,Guayas,Naranjito,Femenino,7
+Ecuador,Guayas,Naranjito,Masculino,6
+Ecuador,Guayas,Playas,Femenino,1
+Ecuador,Guayas,Playas,Masculino,5
+Ecuador,Guayas,Simon Bolivar,Femenino,2
+Ecuador,Imbabura,Antonio Ante,Femenino,7
+Ecuador,Imbabura,Antonio Ante,Masculino,4
+Ecuador,Imbabura,Cotacachi,Femenino,1
+Ecuador,Imbabura,Cotacachi,Masculino,17
+Ecuador,Imbabura,Ibarra,Femenino,37
+Ecuador,Imbabura,Ibarra,Masculino,57
+Ecuador,Imbabura,Otavalo,Femenino,6
+Ecuador,Imbabura,Otavalo,Masculino,26
+Ecuador,Loja,Calvas,Femenino,1
+Ecuador,Loja,Calvas,Masculino,8
+Ecuador,Loja,Celica,Femenino,2
+Ecuador,Loja,Celica,Masculino,2
+Ecuador,Loja,Espíndola,Femenino,1
+Ecuador,Loja,Gonzanamá,Masculino,2
+Ecuador,Loja,Loja,Femenino,54
+Ecuador,Loja,Loja,Masculino,112
+Ecuador,Loja,Macara,Femenino,1
+Ecuador,Loja,Paltas,Femenino,7
+Ecuador,Loja,Paltas,Masculino,14
+Ecuador,Loja,Puyango,Femenino,6
+Ecuador,Loja,Puyango,Masculino,2
+Ecuador,Loja,Saraguro,Femenino,9
+Ecuador,Loja,Saraguro,Masculino,18
+Ecuador,Loja,Zapotillo,Masculino,2
+Ecuador,Los Rios,Babahoyo,Femenino,20
+Ecuador,Los Rios,Babahoyo,Masculino,41
+Ecuador,Los Rios,Buena Fe,Femenino,2
+Ecuador,Los Rios,Buena Fe,Masculino,4
+Ecuador,Los Rios,Montalvo,Femenino,15
+Ecuador,Los Rios,Montalvo,Masculino,26
+Ecuador,Los Rios,Quevedo,Femenino,23
+Ecuador,Los Rios,Quevedo,Masculino,39
+Ecuador,Los Rios,Urdaneta,Masculino,1
+Ecuador,Los Rios,Valencia,Femenino,2
+Ecuador,Los Rios,Valencia,Masculino,4
+Ecuador,Los Rios,Ventanas,Femenino,4
+Ecuador,Los Rios,Ventanas,Masculino,12
+Ecuador,Los Rios,Vinces,Femenino,2
+Ecuador,Manabi,Chone,Femenino,5
+Ecuador,Manabi,Chone,Masculino,2
+Ecuador,Manabi,El Carmen,Femenino,17
+Ecuador,Manabi,El Carmen,Masculino,15
+Ecuador,Manabi,Jipijapa,Femenino,1
+Ecuador,Manabi,Manta,Femenino,4
+Ecuador,Manabi,Manta,Masculino,10
+Ecuador,Manabi,Pedernales,Femenino,1
+Ecuador,Manabi,Pedernales,Masculino,9
+Ecuador,Manabi,Portoviejo,Femenino,6
+Ecuador,Manabi,Portoviejo,Masculino,12
+Ecuador,Manabi,Sucre,Femenino,3
+Ecuador,Manabi,Tosagua,Masculino,1
+Ecuador,Morona Santiago,Huamboya,Masculino,1
+Ecuador,Morona Santiago,Limon Indanza,Femenino,3
+Ecuador,Morona Santiago,Limon Indanza,Masculino,11
+Ecuador,Morona Santiago,Logroño,Masculino,9
+Ecuador,Morona Santiago,Morona,Femenino,134
+Ecuador,Morona Santiago,Morona,Masculino,173
+Ecuador,Morona Santiago,Pablo Sexto,Femenino,1
+Ecuador,Morona Santiago,Pablo Sexto,Masculino,3
+Ecuador,Morona Santiago,Palora,Femenino,14
+Ecuador,Morona Santiago,Palora,Masculino,7
+Ecuador,Morona Santiago,Santiago,Masculino,3
+Ecuador,Morona Santiago,Sucua,Femenino,28
+Ecuador,Morona Santiago,Sucua,Masculino,25
+Ecuador,Morona Santiago,Sucúa,Femenino,1
+Ecuador,Morona Santiago,Taisha,Femenino,1
+Ecuador,Morona Santiago,Taisha,Masculino,4
+Ecuador,Morona Santiago,Tiwintza,Femenino,2
+Ecuador,Morona Santiago,Tiwintza,Masculino,3
+Ecuador,Napo,Archidona,Femenino,37
+Ecuador,Napo,Archidona,Masculino,64
+Ecuador,Napo,El Chaco,Femenino,20
+Ecuador,Napo,El Chaco,Masculino,30
+Ecuador,Napo,Quijos,Femenino,13
+Ecuador,Napo,Quijos,Masculino,34
+Ecuador,Napo,Tena,Femenino,161
+Ecuador,Napo,Tena,Masculino,291
+Ecuador,Orellana,Francisco De Orellana,Femenino,157
+Ecuador,Orellana,Francisco De Orellana,Masculino,295
+Ecuador,Orellana,Loreto,Femenino,10
+Ecuador,Orellana,Loreto,Masculino,17
+Ecuador,Pastaza,Mera,Femenino,17
+Ecuador,Pastaza,Mera,Masculino,21
+Ecuador,Pastaza,Pastaza,Femenino,198
+Ecuador,Pastaza,Pastaza,Masculino,346
+Ecuador,Pastaza,Santa Clara,Femenino,2
+Ecuador,Pastaza,Santa Clara,Masculino,4
+Ecuador,Pichincha,Cayambe,Femenino,13
+Ecuador,Pichincha,Cayambe,Masculino,27
+Ecuador,Pichincha,Distrito Metropolitano De Quito,Femenino,779
+Ecuador,Pichincha,Distrito Metropolitano De Quito,Masculino,1340
+Ecuador,Pichincha,Mejía,Femenino,37
+Ecuador,Pichincha,Mejía,Masculino,48
+Ecuador,Pichincha,Pedro Moncayo,Masculino,1
+Ecuador,Pichincha,Pedro Vicente Maldonado,Femenino,3
+Ecuador,Pichincha,Pedro Vicente Maldonado,Masculino,2
+Ecuador,Pichincha,Puerto Quito,Femenino,5
+Ecuador,Pichincha,Puerto Quito,Masculino,8
+Ecuador,Pichincha,Rumiñahui,Femenino,8
+Ecuador,Pichincha,Rumiñahui,Masculino,10
+Ecuador,Pichincha,San Miguel De Los Bancos,Femenino,11
+Ecuador,Pichincha,San Miguel De Los Bancos,Masculino,18
+Ecuador,Santa Elena,Salinas,Masculino,2
+Ecuador,Santa Elena,Santa Elena,Femenino,2
+Ecuador,Sucumbios,Cascales,Femenino,2
+Ecuador,Sucumbios,Cascales,Masculino,7
+Ecuador,Sucumbios,Gonzalo Pizarro,Femenino,5
+Ecuador,Sucumbios,Gonzalo Pizarro,Masculino,21
+Ecuador,Sucumbios,Lago Agrio,Femenino,91
+Ecuador,Sucumbios,Lago Agrio,Masculino,228
+Ecuador,Sucumbios,Shushufindi,Femenino,26
+Ecuador,Sucumbios,Shushufindi,Masculino,38
+Ecuador,Sucumbios,Sucumbios,Femenino,47
+Ecuador,Sucumbios,Sucumbios,Masculino,66
+Ecuador,Tungurahua,Ambato,Femenino,816
+Ecuador,Tungurahua,Ambato,Masculino,1847
+Ecuador,Tungurahua,Baños De Agua Santa,Femenino,120
+Ecuador,Tungurahua,Baños De Agua Santa,Masculino,165
+Ecuador,Tungurahua,Cevallos,Femenino,15
+Ecuador,Tungurahua,Cevallos,Masculino,40
+Ecuador,Tungurahua,Mocha,Femenino,34
+Ecuador,Tungurahua,Mocha,Masculino,48
+Ecuador,Tungurahua,Patate,Femenino,24
+Ecuador,Tungurahua,Patate,Masculino,27
+Ecuador,Tungurahua,Quero,Femenino,41
+Ecuador,Tungurahua,Quero,Masculino,83
+Ecuador,Tungurahua,San Pedro De Pelileo,Femenino,136
+Ecuador,Tungurahua,San Pedro De Pelileo,Masculino,225
+Ecuador,Tungurahua,Santiago De Píllaro,Femenino,88
+Ecuador,Tungurahua,Santiago De Píllaro,Masculino,188
+Ecuador,Tungurahua,Tisaleo,Femenino,12
+Ecuador,Tungurahua,Tisaleo,Masculino,37

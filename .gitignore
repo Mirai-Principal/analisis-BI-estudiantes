@@ -1,0 +1,188 @@
+# Big Data Analytics Project .gitignore
+
+# ===========================
+# Data Files (Large/Sensitive)
+# ===========================
+# Uncomment lines below if you want to ignore specific data files
+# *.csv
+# *.xlsx
+# *.xls
+# *.ods
+
+# Temporary/Cache data files
+*.tmp
+*.temp
+*~$*
+.~lock.*
+
+# Database dumps and backups
+*.sql.bak
+*.dump
+*.backup
+
+# ===========================
+# Power BI Files
+# ===========================
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
+
+# Power BI cache
+*.cache
+
+# ===========================
+# Kettle/PDI (Pentaho Data Integration)
+# ===========================
+# Kettle logs
+*.log
+kettle.log*
+
+# Kettle temporary files
+*.tmp.kjb
+*.tmp.ktr
+
+# ===========================
+# Operating System Files
+# ===========================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================
+# IDE and Editor Files
+# ===========================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================
+# Documentation Build Files
+# ===========================
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# ===========================
+# Backup and Temporary Files
+# ===========================
+# General backups
+*.bak
+*.old
+*.orig
+*.save
+*~
+
+# Office temporary files
+~$*
+
+# ===========================
+# Logs and Runtime Files
+# ===========================
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================
+# Environment and Configuration
+# ===========================
+.env
+.env.local
+.env.*.local
+config.local.*
+
+# Connection strings and credentials
+connections.xml
+.credentials
+*.key
+*.pem
+
+# ===========================
+# Output and Build Directories
+# ===========================
+output/
+build/
+dist/
+target/
+reports/
+results/
+
+# ===========================
+# Custom Project Ignores
+# ===========================
+# Add any project-specific files or folders to ignore here
+# Example: ignore specific large datasets
+# /fuentes/large_dataset.csv
+
+# Temporary analysis files
+temp_analysis/
+scratch/
